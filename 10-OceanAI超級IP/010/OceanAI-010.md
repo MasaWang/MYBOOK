@@ -252,6 +252,12 @@ The answers can reveal what a name, a logo, or a single product can only hint at
 
 一個名字、一個標誌或一件產品所能透露的線索有限。這些問題的答案，可以讓我們看得更深。
 
+Creative DNA is a generative foundation. It enables diverse expressions to inherit a common intellectual origin.
+
+創造基因是一種生成基礎，使不同的創造形態能夠繼承共同的思想源頭。
+
+![OceanAI Creative DNA — Proposed Model｜OceanAI 創造基因——研究模型](media/oceanai-creative-dna-white.png)
+
 ---
 
 ## Creative Structure｜創造結構
