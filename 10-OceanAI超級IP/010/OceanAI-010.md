@@ -97,7 +97,7 @@ I know it. I like it. I believe in what it stands for. I feel I belong here. I w
 
 我知道它。我喜歡它。我相信它所代表的價值。我覺得自己屬於這裡。我也想動手創作。
 
-![From recognition to participation｜從辨識到參與](media/01-011.png)
+![From recognition to participation｜從辨識到參與](media/01-011-white.png)
 
 These five stages need not follow a fixed sequence. A child might build something with a set of bricks long before learning the name on the box.
 
@@ -165,7 +165,7 @@ A single successful campaign can drive enormous traffic to an ordinary IP.
 
 普通 IP 可以依靠一次成功的傳播獲得巨大流量。
 
-![The Super IP value flywheel｜超級 IP 的價值飛輪](media/01-020.png)
+![The Super IP value flywheel｜超級 IP 的價值飛輪](media/01-020-white.png)
 
 A Super IP can turn attention into trust, translate trust into value and reinvest that value in creation, drawing fresh attention in turn.
 
@@ -223,7 +223,7 @@ A worldview helps us understand the world, interpret change, discover problems, 
 
 世界觀幫助我們理解世界、解讀變化、發現問題，並想像新的可能性。
 
-![One worldview, many expressions｜一個世界觀，多種表達](media/01-016.png)
+![One worldview, many expressions｜一個世界觀，多種表達](media/01-016-white.png)
 
 A worldview can give rise to a book, an architectural theory, a technological system, a physical product, an artistic language, or an entirely new way of living.
 
@@ -266,7 +266,7 @@ Creative DNA is a generative foundation. It enables diverse expressions to inher
 
 **什麼樣的結構能夠孕育創造，並使創造持續發展？**
 
-![Essential core, creative structure, creative expression｜本質核心、創造結構、創造表達](media/08-042-creative.png)
+![Essential core, creative structure, creative expression｜本質核心、創造結構、創造表達](media/08-042-creative-white.png)
 
 Our convictions may endure for generations. How we work together changes with experience. What we create can take a new form each time.
 
@@ -284,7 +284,7 @@ Each form of creation gives OceanAI a recognizable identity. We call these our f
 
 四種創造，讓人們從四個方面認識 OceanAI。我們把它們稱為思想 IP、工程 IP、產品 IP 與文化 IP。
 
-![Four domains of creation｜四大創造領域](media/22-018.png)
+![Four domains of creation｜四大創造領域](media/22-018-white.png)
 
 I see intellectual creation as fundamental to all four domains. Each should retain its independence and learn from the others.
 
@@ -318,7 +318,7 @@ A scientist, an artist, and a designer might all be curious about the same momen
 
 面對同一刻的寧靜，科學家、藝術家與設計師也許都感到好奇。他們各自會留意到什麼？
 
-![Different fields of inquiry｜不同領域的探索](media/04-022.png)
+![Different fields of inquiry｜不同領域的探索](media/04-022-white.png)
 
 I might ask what they heard. A designer might ask what someone had the good sense to leave out.
 
@@ -383,7 +383,7 @@ Does an idea expand our understanding of what is possible? Is it worth pursuing?
 
 一個想法有沒有拓展我們對可能性的理解？它值得追求嗎？在決定投入一項新的創造之前，我們可以先問問自己。
 
-![Six questions for a new undertaking｜面對一項新創造的六個問題](media/08-094.png)
+![Six questions for a new undertaking｜面對一項新創造的六個問題](media/08-094-white.png)
 
 The answer may depend on whose life we imagine changing. Whose perspective have we left out?
 
@@ -465,7 +465,7 @@ How can people act as a whole while retaining their independence?
 
 人們如何保持各自的獨立性，同時作為一個整體行動？
 
-![Flock formation｜鳥群編隊](media/17-113.png)
+![Flock formation｜鳥群編隊](media/17-113-white.png)
 
 We draw on three images. The archipelago suggests distinct, connected groups. A flock formation shows how participants gather around a shared purpose. The flocking mechanism invites us to study how each adjusts in response to others.
 
@@ -479,7 +479,7 @@ Where can artificial intelligence help a team explore more possibilities? Who de
 
 人工智能在哪些地方可以幫助團隊探索更多可能性？由誰決定哪些值得追求？
 
-![People and AI in creative work｜人與人工智能共同創造](media/09-159.png)
+![People and AI in creative work｜人與人工智能共同創造](media/09-159-white.png)
 
 A team might ask AI to turn open questions from a design review into a checklist. People remain responsible for setting its purpose, weighing the consequences, and deciding when the work is ready to share.
 
@@ -635,7 +635,7 @@ Trust grows over time as people compare what we say, what we deliver, and what t
 
 我們說了什麼，交付了什麼，人們又親身感受到什麼？三者長期相符，信任才逐漸累積。
 
-![從思想到親身體驗](media/23-071.png)
+![從思想到親身體驗](media/23-071-white.png)
 
 After several years of using an Artibird product, what still works as well as it did on day one? What has become harder to use?
 
@@ -701,7 +701,7 @@ OceanAI’s story can grow out of its own explorations and the work people do to
 
 OceanAI 的故事，可以從自身的探索與人們共同的創造中展開。
 
-![四個敘事維度](media/24-092.png)
+![四個敘事維度](media/24-092-white.png)
 
 It can unfold through the writing of a book, the development of a theory, the making of a product, and the experiences of the people who encounter these creations.
 
@@ -731,7 +731,7 @@ A person may appreciate a product, engage with a philosophical idea, or contribu
 
 一個人可以欣賞某件產品、探討某個哲學觀點，或參與一項研究，而無須接受完整的世界觀。
 
-![文化參與的六種可能](media/24-112.png)
+![文化參與的六種可能](media/24-112-white.png)
 
 These are possible ways to take part. People should be free to decide where their involvement begins and ends.
 
@@ -745,7 +745,7 @@ These are possible ways to take part. People should be free to decide where thei
 
 **即使意見不同，我還能在這裡感到歸屬嗎？**
 
-![共同意義與個體認同](media/24-127.png)
+![共同意義與個體認同](media/24-127-white.png)
 
 Cultural belonging should leave room for independent judgment, critical thinking, and the freedom to disagree. One way to see whether it does is to ask the person who challenged a decision how the team responded.
 
@@ -779,7 +779,7 @@ What would you want to leave the next person who takes up your work?
 
 如果有一天，別人接手你的工作，你最希望留給他什麼？
 
-![Three forms of inheritance｜繼承的三種形態](media/29-042.png)
+![Three forms of inheritance｜繼承的三種形態](media/29-042-white.png)
 
 A finished work tells us what someone chose. The conversation behind it can tell us why they chose it, where they hesitated, and which questions they left open.
 
@@ -793,7 +793,7 @@ A founder can set a direction and begin the work. How far it goes depends on whe
 
 創始人可以提出最初的願景，開始一項創造。它能走多遠，取決於後來的人能否理解、質疑並拓展最初的想法。
 
-![The founder and future generations｜創始人與後來的創造者](media/29-082.png)
+![The founder and future generations｜創始人與後來的創造者](media/29-082-white.png)
 
 Imagine a future designer reading our notes on what makes a product worth keeping. The most useful passage might be the one where two people disagreed.
 
