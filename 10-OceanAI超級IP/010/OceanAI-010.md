@@ -545,7 +545,7 @@ When someone brings an Artibird product home, what could they discover about Oce
 
 ---
 
-## A Sense of Beauty｜美的感受
+## Design Through the Senses｜設計的感官表達
 
 A worldview can be expressed through language, but it can also become perceptible through form, material, light, movement, sound, and space.
 
