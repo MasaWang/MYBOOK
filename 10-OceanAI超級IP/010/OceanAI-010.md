@@ -207,6 +207,10 @@ For OceanAI, I’d like to explore the possibility of a Super IP rooted in a wor
 
 **人工智能應當如何參與我們的日常生活？**
 
+OceanAI designs for households as well as businesses, schools, and hospitals. We consider how intelligence can serve people in homes, commercial buildings, on school campuses, and in hospitals.
+
+OceanAI 面向家庭，也面向企業、學校和醫院；我們考慮的智慧空間，包括住宅、商業建築、校園和醫院。
+
 A writer, an engineer, a designer, and someone who lives with the product may each have a different answer.
 
 作者、工程師、設計師，以及每天使用產品的人，可能各有不同的答案。
@@ -539,6 +543,10 @@ Artibird is where we want people to experience our product philosophy firsthand.
 
 我們希望人們透過 Artibird 這個品牌，親身感受 OceanAI 的產品觀。我們想賦予智能具體的形態，讓它走進人們生活的空間。
 
+Artibird is an intelligent device system designed for different kinds of spaces. Homes, commercial buildings, schools, and hospitals have different needs, and the devices can be combined to suit each setting.
+
+Artibird 是為多種空間設計的智能設備系統。住宅、商業建築、學校和醫院各有不同的使用需求，設備可以按場景搭配。
+
 When someone brings an Artibird product home, what could they discover about OceanAI simply by living with it?
 
 當一個人把 Artibird 的產品帶回家，朝夕相處之間，他能從中認識一個怎樣的 OceanAI？
@@ -623,9 +631,9 @@ Trust grows over time as people compare what we say, what we deliver, and what t
 
 ![從思想到親身體驗](media/23-071.png)
 
-Imagine you’ve lived with an Artibird product for several years. What still works as well as it did on the first day? What has become harder to use?
+After several years of using an Artibird product, what still works as well as it did on day one? What has become harder to use?
 
-假如你把一件 Artibird 產品帶回家，用了幾年，哪些地方還跟當初一樣好用？哪些地方已經不順手了？
+一件 Artibird 產品用了幾年，哪些地方還和第一天一樣好用？哪些地方已經不順手了？
 
 ---
 
