@@ -577,9 +577,9 @@ I propose five aesthetic principles to explore. How might each one influence the
 | Naturalness<br>自然性 | Technology and expression participate naturally in human life.<br>技術與表達自然地參與人類生活。 |
 | Continuity<br>連續性 | Different expressions inherit recognizable creative principles.<br>不同表達繼承可辨識的創造原則。 |
 
-**One worldview can give rise to many forms of beauty.**
+**The same worldview can take shape in many different designs.**
 
-**一個世界觀，可以孕育多種美的形態。**
+**同一個世界觀，可以透過不同的設計表達出來。**
 
 ---
 
