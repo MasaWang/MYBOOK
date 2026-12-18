@@ -51,9 +51,9 @@ That is where I would like to begin.
 
 ## The Nature of Super IP｜超級 IP 的本質
 
-**What makes a familiar character, brand, or product a Super IP?**
+**What makes a Super IP “super”?**
 
-**究竟是什麼，使一個普通 IP 成為超級 IP？**
+**超級 IP 的「超級」，究竟指的是什麼？**
 
 Is it the attention it attracts, the personality behind it, the ideas, the stories, the products, or the culture?
 
@@ -174,6 +174,10 @@ A Super IP can turn attention into trust, translate trust into value and reinves
 Continuity thus becomes an important measure of a Super IP.
 
 連續性因此成為衡量超級 IP 的重要尺度。
+
+Once people remember a name, what happens next?
+
+人們記住了一個名字，接下來會發生什麼？
 
 ---
 
