@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1020" viewBox="0 0 1280 1020"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#78919E"/></marker></defs><rect width="1280" height="1020" fill="white"/>
+<text x="64" y="54" font-family="Noto Sans CJK TC, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#152F3D">OMAS — Shared Agent Infrastructure</text>
+<text x="64" y="92" font-family="Noto Sans CJK TC, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#526D7B">OMAS 共用智能體基礎設施</text>
+<line x1="64" y1="117" x2="1216" y2="117" stroke="#D2DEE5" stroke-width="2" stroke-linecap="round"/>
+<rect x="64" y="145" width="1152" height="108" rx="16" fill="#123147" stroke="none" stroke-width="2"/>
+<text x="640.0" y="193.84539999999998" font-family="Noto Sans CJK TC, sans-serif" font-size="31" font-weight="700" text-anchor="middle" fill="#FFFFFF">OMAS Shared Agent Infrastructure</text>
+<text x="640.0" y="230.21159999999998" font-family="Noto Sans CJK TC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#D9F5F1">共用智能體基礎設施</text>
+<rect x="64" y="275" width="1152" height="91" rx="12" fill="#F2F6F8" stroke="#D2DEE5" stroke-width="2"/>
+<rect x="64" y="275" width="8" height="91" rx="4" fill="#086B72" stroke="none" stroke-width="2"/>
+<text x="98" y="310" font-family="Noto Sans CJK TC, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#152F3D">Agent Orchestration</text>
+<text x="98" y="343" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">智能體協同</text>
+<line x1="550" y1="291" x2="550" y2="350" stroke="#D2DEE5" stroke-width="2" stroke-linecap="round"/>
+<text x="580" y="309" font-family="Noto Sans CJK TC, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#152F3D">Task decomposition, assignment, collaboration and scheduling</text>
+<text x="580" y="341" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">任務分解、分配、協作及調度</text>
+<rect x="64" y="378" width="1152" height="91" rx="12" fill="#F2F6F8" stroke="#D2DEE5" stroke-width="2"/>
+<rect x="64" y="378" width="8" height="91" rx="4" fill="#086B72" stroke="none" stroke-width="2"/>
+<text x="98" y="413" font-family="Noto Sans CJK TC, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#152F3D">Context &amp; Memory</text>
+<text x="98" y="446" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">情境與記憶</text>
+<line x1="550" y1="394" x2="550" y2="453" stroke="#D2DEE5" stroke-width="2" stroke-linecap="round"/>
+<text x="580" y="412" font-family="Noto Sans CJK TC, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#152F3D">Work context, past experience and knowledge accumulation</text>
+<text x="580" y="444" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">工作上下文、歷史經驗及知識積累</text>
+<rect x="64" y="481" width="1152" height="91" rx="12" fill="#F2F6F8" stroke="#D2DEE5" stroke-width="2"/>
+<rect x="64" y="481" width="8" height="91" rx="4" fill="#086B72" stroke="none" stroke-width="2"/>
+<text x="98" y="516" font-family="Noto Sans CJK TC, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#152F3D">Tool &amp; Skill Registry</text>
+<text x="98" y="549" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">工具與技能庫</text>
+<line x1="550" y1="497" x2="550" y2="556" stroke="#D2DEE5" stroke-width="2" stroke-linecap="round"/>
+<text x="580" y="515" font-family="Noto Sans CJK TC, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#152F3D">Tool invocation, specialized skills and skill evolution</text>
+<text x="580" y="547" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">工具調用、專業技能及技能演進</text>
+<rect x="64" y="584" width="1152" height="91" rx="12" fill="#F2F6F8" stroke="#D2DEE5" stroke-width="2"/>
+<rect x="64" y="584" width="8" height="91" rx="4" fill="#086B72" stroke="none" stroke-width="2"/>
+<text x="98" y="619" font-family="Noto Sans CJK TC, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#152F3D">Task &amp; Workflow</text>
+<text x="98" y="652" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">任務與工作流程</text>
+<line x1="550" y1="600" x2="550" y2="659" stroke="#D2DEE5" stroke-width="2" stroke-linecap="round"/>
+<text x="580" y="618" font-family="Noto Sans CJK TC, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#152F3D">Task status, continuous execution and handoff</text>
+<text x="580" y="650" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">任務狀態、持續執行及工作交接</text>
+<rect x="64" y="687" width="1152" height="91" rx="12" fill="#F2F6F8" stroke="#D2DEE5" stroke-width="2"/>
+<rect x="64" y="687" width="8" height="91" rx="4" fill="#086B72" stroke="none" stroke-width="2"/>
+<text x="98" y="722" font-family="Noto Sans CJK TC, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#152F3D">Identity &amp; Authorization</text>
+<text x="98" y="755" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">身分與授權</text>
+<line x1="550" y1="703" x2="550" y2="762" stroke="#D2DEE5" stroke-width="2" stroke-linecap="round"/>
+<text x="580" y="721" font-family="Noto Sans CJK TC, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#152F3D">Agent identity, permissions and human approval</text>
+<text x="580" y="753" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">智能體身分、權限及人工審批</text>
+<rect x="64" y="790" width="1152" height="91" rx="12" fill="#F2F6F8" stroke="#D2DEE5" stroke-width="2"/>
+<rect x="64" y="790" width="8" height="91" rx="4" fill="#086B72" stroke="none" stroke-width="2"/>
+<text x="98" y="825" font-family="Noto Sans CJK TC, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#152F3D">Evidence &amp; Evaluation</text>
+<text x="98" y="858" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">證據與評估</text>
+<line x1="550" y1="806" x2="550" y2="865" stroke="#D2DEE5" stroke-width="2" stroke-linecap="round"/>
+<text x="580" y="824" font-family="Noto Sans CJK TC, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#152F3D">Execution records, outcome verification and quality evaluation</text>
+<text x="580" y="856" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">執行記錄、成果驗證及品質評估</text>
+<rect x="64" y="893" width="1152" height="91" rx="12" fill="#F2F6F8" stroke="#D2DEE5" stroke-width="2"/>
+<rect x="64" y="893" width="8" height="91" rx="4" fill="#086B72" stroke="none" stroke-width="2"/>
+<text x="98" y="928" font-family="Noto Sans CJK TC, sans-serif" font-size="25" font-weight="700" text-anchor="start" fill="#152F3D">Model Gateway</text>
+<text x="98" y="961" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">模型閘道</text>
+<line x1="550" y1="909" x2="550" y2="968" stroke="#D2DEE5" stroke-width="2" stroke-linecap="round"/>
+<text x="580" y="927" font-family="Noto Sans CJK TC, sans-serif" font-size="18" font-weight="400" text-anchor="start" fill="#152F3D">Access to diverse models, local and cloud intelligence</text>
+<text x="580" y="959" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">不同模型、本地與雲端智能能力的接入</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1080" viewBox="0 0 1280 1080"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#78919E"/></marker></defs><rect width="1280" height="1080" fill="white"/>
+<text x="64" y="54" font-family="Noto Sans CJK TC, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#152F3D">OMAS — Spatial Agent &amp; Runtime Execution</text>
+<text x="64" y="92" font-family="Noto Sans CJK TC, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#526D7B">空間智能體與 Runtime 執行</text>
+<line x1="64" y1="117" x2="1216" y2="117" stroke="#D2DEE5" stroke-width="2" stroke-linecap="round"/>
+<rect x="150" y="145" width="980" height="126" rx="16" fill="#086B72" stroke="none" stroke-width="2"/>
+<text x="640.0" y="188.262" font-family="Noto Sans CJK TC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#FFFFFF">Spatial Agent｜空間智能體</text>
+<text x="640.0" y="223.2082" font-family="Noto Sans CJK TC, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#FFFFFF">Understanding · Reasoning · Planning</text>
+<text x="640.0" y="253.6814" font-family="Noto Sans CJK TC, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#D9F5F1">理解、推理、規劃</text>
+<line x1="640" y1="271" x2="640" y2="295" stroke="#78919E" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="150" y="306" width="980" height="100" rx="16" fill="#FFFFFF" stroke="#D2DEE5" stroke-width="2"/>
+<text x="640.0" y="337.9518" font-family="Noto Sans CJK TC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" fill="#152F3D">Spatial Strategy｜空間運行策略</text>
+<text x="640.0" y="368.638" font-family="Noto Sans CJK TC, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#526D7B">Lighting · Climate · Curtains · Energy Strategies</text>
+<text x="640.0" y="397.03799999999995" font-family="Noto Sans CJK TC, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#526D7B">照明、空調、窗簾、能源使用策略</text>
+<line x1="640" y1="406" x2="640" y2="430" stroke="#78919E" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="150" y="441" width="980" height="126" rx="16" fill="#F2F6F8" stroke="#D2DEE5" stroke-width="2"/>
+<g transform="translate(202 503)"><path d="M0 -19 L17 -12 V1 Q15 15 0 21 Q-15 15 -17 1 V-12 Z M-8 0 L-2 6 L9 -6" stroke="#086B72" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="640" y="479" font-family="Noto Sans CJK TC, sans-serif" font-size="29" font-weight="700" text-anchor="middle" fill="#152F3D">Policy &amp; Authorization</text>
+<text x="640" y="515" font-family="Noto Sans CJK TC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#152F3D">策略驗證與授權</text>
+<text x="640" y="543" font-family="Noto Sans CJK TC, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#526D7B">Permissions · Time · Space · Devices · Safety Constraints</text>
+<text x="640" y="560" font-family="Noto Sans CJK TC, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#526D7B">權限 · 時間 · 空間 · 設備 · 安全限制</text>
+<line x1="640" y1="567" x2="640" y2="591" stroke="#78919E" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="150" y="602" width="980" height="105" rx="16" fill="#FFFFFF" stroke="#D2DEE5" stroke-width="2"/>
+<text x="640.0" y="648.962" font-family="Noto Sans CJK TC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#152F3D">ORT / ART</text>
+<text x="640.0" y="685.0015999999999" font-family="Noto Sans CJK TC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" fill="#526D7B">Runtime Execution｜運行執行</text>
+<line x1="640" y1="707" x2="640" y2="731" stroke="#78919E" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="150" y="742" width="980" height="199" rx="16" fill="#123147" stroke="none" stroke-width="2"/>
+<text x="640" y="786" font-family="Noto Sans CJK TC, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">Artibird</text>
+<text x="640" y="821" font-family="Noto Sans CJK TC, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#D9F5F1">Intelligent Device System｜智能設備系統</text>
+<g transform="translate(272 858)"><path d="M-8 9 Q-8 3 -13 -3 A14 14 0 1 1 13 -3 Q8 3 8 9 Z M-7 15 H7 M-4 20 H4" stroke="#D9F5F1" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="272" y="897" font-family="Noto Sans CJK TC, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">Lighting</text>
+<text x="272" y="925" font-family="Noto Sans CJK TC, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#D9F5F1">照明</text>
+<g transform="translate(517 858)"><path d="M-20 -10 H12 Q23 -10 19 -18 Q17 -22 11 -18 M-20 0 H16 Q26 0 21 10 M-20 10 H3 Q12 10 9 19" stroke="#D9F5F1" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="517" y="897" font-family="Noto Sans CJK TC, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">Climate</text>
+<text x="517" y="925" font-family="Noto Sans CJK TC, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#D9F5F1">空調</text>
+<g transform="translate(762 858)"><path d="M-18 -18 H18 V18 H-18 Z M-18 -9 H18 M-18 0 H18 M-18 9 H18 M12 -18 V18" stroke="#D9F5F1" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="762" y="897" font-family="Noto Sans CJK TC, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">Curtains</text>
+<text x="762" y="925" font-family="Noto Sans CJK TC, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#D9F5F1">窗簾</text>
+<g transform="translate(1007 858)"><path d="M0 -20 Q-17 1 -17 7 A17 17 0 0 0 17 7 Q17 1 0 -20 Z" stroke="#D9F5F1" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1007" y="897" font-family="Noto Sans CJK TC, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#FFFFFF">Irrigation</text>
+<text x="1007" y="925" font-family="Noto Sans CJK TC, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#D9F5F1">灌溉</text>
+<path d="M1130 842 H1190 V208 H1132" fill="none" stroke="#086B72" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)" stroke-dasharray="7 7"/>
+<text x="640" y="982" font-family="Noto Sans CJK TC, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#086B72">Device State &amp; Feedback｜設備狀態與執行回饋</text>
+<text x="640" y="1018" font-family="Noto Sans CJK TC, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#526D7B">返回智能體 · Feedback to Spatial Agent</text>
+</svg>

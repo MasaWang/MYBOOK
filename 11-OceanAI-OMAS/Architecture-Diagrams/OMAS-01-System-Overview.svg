@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="965" viewBox="0 0 1280 965"><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#78919E"/></marker></defs><rect width="1280" height="965" fill="white"/>
+<text x="64" y="54" font-family="Noto Sans CJK TC, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#152F3D">OMAS — System Overview</text>
+<text x="64" y="92" font-family="Noto Sans CJK TC, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#526D7B">OceanAI 多智能體系統｜總體架構</text>
+<line x1="64" y1="117" x2="1216" y2="117" stroke="#D2DEE5" stroke-width="2" stroke-linecap="round"/>
+<rect x="220" y="145" width="840" height="130" rx="16" fill="#123147" stroke="none" stroke-width="2"/>
+<text x="640.0" y="190.3188" font-family="Noto Sans CJK TC, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">OceanAI</text>
+<text x="640.0" y="225.9182" font-family="Noto Sans CJK TC, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#FFFFFF">Human Direction &amp; Governance</text>
+<text x="640.0" y="257.4848" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#D9F5F1">人的方向、決策與治理</text>
+<line x1="640" y1="275" x2="640" y2="302" stroke="#78919E" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="220" y="311" width="840" height="132" rx="16" fill="#086B72" stroke="none" stroke-width="2"/>
+<text x="640.0" y="357.3188" font-family="Noto Sans CJK TC, sans-serif" font-size="32" font-weight="700" text-anchor="middle" fill="#FFFFFF">OMAS</text>
+<text x="640.0" y="392.91819999999996" font-family="Noto Sans CJK TC, sans-serif" font-size="23" font-weight="400" text-anchor="middle" fill="#FFFFFF">OceanAI Multi-Agent System</text>
+<text x="640.0" y="424.48479999999995" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#D9F5F1">OceanAI 多智能體系統</text>
+<line x1="640" y1="443" x2="640" y2="474" stroke="#78919E" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="45" y="482" width="1190" height="330" rx="18" fill="#FFFFFF" stroke="#D2DEE5" stroke-width="2"/>
+<rect x="64" y="493" width="564" height="148" rx="16" fill="#F2F6F8" stroke="#D2DEE5" stroke-width="2"/>
+<g transform="translate(106 536)"><path d="M-15 -15 H-5 V15 H-15 Z M-1 -15 H8 V15 H-1 Z M12 -13 L21 -10 L14 16 L5 13" stroke="#3686C3" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="530" font-family="Noto Sans CJK TC, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#152F3D">Knowledge Agents</text>
+<text x="144" y="561" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">知識管理智能體</text>
+<line x1="88" y1="579" x2="604" y2="579" stroke="#D2DEE5" stroke-width="1" stroke-linecap="round"/>
+<text x="346" y="604" font-family="Noto Sans CJK TC, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#526D7B">GitHub · Documents · Research</text>
+<text x="346" y="629" font-family="Noto Sans CJK TC, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#526D7B">資料庫、文檔、研究成果</text>
+<rect x="652" y="493" width="564" height="148" rx="16" fill="#F2F6F8" stroke="#D2DEE5" stroke-width="2"/>
+<g transform="translate(694 536)"><path d="M-6 -12 L-20 0 L-6 12 M6 -12 L20 0 L6 12 M4 -18 L-4 18" stroke="#3686C3" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="732" y="530" font-family="Noto Sans CJK TC, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#152F3D">Engineering Agents</text>
+<text x="732" y="561" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">工程研發智能體</text>
+<line x1="676" y1="579" x2="1192" y2="579" stroke="#D2DEE5" stroke-width="1" stroke-linecap="round"/>
+<text x="934" y="604" font-family="Noto Sans CJK TC, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#526D7B">Software · Firmware · Hardware</text>
+<text x="934" y="629" font-family="Noto Sans CJK TC, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#526D7B">軟體、韌體、硬體研發</text>
+<rect x="64" y="657" width="564" height="148" rx="16" fill="#F2F6F8" stroke="#D2DEE5" stroke-width="2"/>
+<g transform="translate(106 700)"><path d="M-21 0 H-12 L-5 -15 L4 15 L11 0 H21" stroke="#086B72" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="694" font-family="Noto Sans CJK TC, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#152F3D">Operations Agents</text>
+<text x="144" y="725" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">運維智能體</text>
+<line x1="88" y1="743" x2="604" y2="743" stroke="#D2DEE5" stroke-width="1" stroke-linecap="round"/>
+<text x="346" y="768" font-family="Noto Sans CJK TC, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#526D7B">ORT · ART · Health · Diagnostics</text>
+<text x="346" y="793" font-family="Noto Sans CJK TC, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#526D7B">監測、診斷、恢復建議</text>
+<rect x="652" y="657" width="564" height="148" rx="16" fill="#F2F6F8" stroke="#D2DEE5" stroke-width="2"/>
+<g transform="translate(694 700)"><path d="M-21 -2 L0 -20 L21 -2 M-15 -5 V17 H15 V-5 M-5 17 V3 H5 V17" stroke="#086B72" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="732" y="694" font-family="Noto Sans CJK TC, sans-serif" font-size="27" font-weight="700" text-anchor="start" fill="#152F3D">Spatial Agents</text>
+<text x="732" y="725" font-family="Noto Sans CJK TC, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#526D7B">空間智能體</text>
+<line x1="676" y1="743" x2="1192" y2="743" stroke="#D2DEE5" stroke-width="1" stroke-linecap="round"/>
+<text x="934" y="768" font-family="Noto Sans CJK TC, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#526D7B">Context · Strategy · Authorization</text>
+<text x="934" y="793" font-family="Noto Sans CJK TC, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#526D7B">空間理解、策略、授權執行</text>
+<line x1="64" y1="826" x2="1216" y2="826" stroke="#D2DEE5" stroke-width="2" stroke-linecap="round"/>
+<rect x="64" y="844" width="552" height="94" rx="16" fill="#FFFFFF" stroke="#D2DEE5" stroke-width="2"/>
+<text x="340.0" y="873.605" font-family="Noto Sans CJK TC, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#152F3D">Digital World</text>
+<text x="340.0" y="903.638" font-family="Noto Sans CJK TC, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#526D7B">數位世界</text>
+<text x="340.0" y="929.8512" font-family="Noto Sans CJK TC, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#526D7B">GitHub · Knowledge · Engineering</text>
+<rect x="640" y="844" width="576" height="94" rx="16" fill="#FFFFFF" stroke="#D2DEE5" stroke-width="2"/>
+<text x="928.0" y="873.605" font-family="Noto Sans CJK TC, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#152F3D">Physical World</text>
+<text x="928.0" y="903.638" font-family="Noto Sans CJK TC, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#526D7B">物理世界</text>
+<text x="928.0" y="929.8512" font-family="Noto Sans CJK TC, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#526D7B">ORT · ART · Artibird</text>
+</svg>
