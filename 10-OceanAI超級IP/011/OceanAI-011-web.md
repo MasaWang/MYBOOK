@@ -734,25 +734,13 @@ Two people looking at the same photograph may see entirely different things. I w
 
 ## Business as Cultural Practice｜商業作為文化實踐
 
-At OceanAI, we see business as a form of cultural practice. Through business, ideas, values, products, and experiences enter society, connect with people, and acquire economic value.
+Suppose you choose an Artibird product because you want to use it for years. When it needs repair, what would you expect us to do? How we respond then may tell you more about what we value than anything we said when you bought it.
 
-在 OceanAI，我們把商業視為一種文化實踐。思想、價值觀、產品與體驗透過商業進入社會，與人建立關係，並形成經濟價值。
+假如你選擇 Artibird，是想把一件產品用上許多年。當它需要維修時，你會期待我們怎麼做？到了那個時候，我們怎麼回應，可能比當初賣產品時說過的任何話，更能讓你看出我們在乎什麼。
 
-Beyond sales and profits, business shapes ways of life, shared values, relationships, trust, and what one generation passes on to the next. How might a worldview enter everyday life through commerce?
+Revenue helps us keep making products and supporting the people who use them. How we earn that revenue and what we do with it are part of how we put our values into practice.
 
-除了交易與盈利，商業也關乎生活方式、價值認同、社會關係、信任與文化傳承。世界觀如何透過商業進入人們的生活？
-
-**Worldview → Thought → Cultural Expression → Commercial Practice → Human Life**
-
-**世界觀 → 思想 → 文化表達 → 商業實踐 → 人類生活**
-
-Imagine buying an Artibird product because you want to keep it for years. When it needs repair, what would you expect from us? The answer we give you then may shape your trust in us more than anything we said at the time of sale.
-
-假如你選擇 Artibird，是因為想把一件產品用上許多年。當它需要維修時，你會期待我們怎麼做？那時我們給你的答覆，或許比當初銷售時說過的任何話，更能影響你對我們的信任。
-
-**Commerce gives culture a way to participate in everyday life.**
-
-**商業讓文化得以進入日常生活。**
+有了收入，我們才有條件繼續做產品，也能照顧已經在使用它的人。這筆收入怎麼來，又用在什麼地方，正是我們實踐價值觀的一部分。
 
 ---
 
