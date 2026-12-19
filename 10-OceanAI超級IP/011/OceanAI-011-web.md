@@ -716,22 +716,6 @@ It can unfold through the writing of a book, the development of a theory, the ma
 
 ---
 
-## A World of Images｜影像的世界
-
-I am especially drawn to the idea of a visual world for OceanAI.
-
-我尤其重視 OceanAI 的視覺世界。
-
-It could bring my photography, computer graphics, art, design, and philosophical inquiry into closer contact, opening another path between intellectual and cultural creation at OceanAI.
-
-它可以使我的攝影、電腦繪圖、藝術、設計與哲學研究形成新的聯繫，也為 OceanAI 的思想創造與文化創造開闢另一條路。
-
-Two people looking at the same photograph may see entirely different things. I would love to hear what caught your eye.
-
-兩個人看同一張照片，看到的東西也許截然不同。我很想聽聽，最先吸引你目光的是什麼？
-
----
-
 ## Business as Cultural Practice｜商業作為文化實踐
 
 Suppose you choose an Artibird product because you want to use it for years. When it needs repair, what would you expect us to do? How we respond then may tell you more about what we value than anything we said when you bought it.
