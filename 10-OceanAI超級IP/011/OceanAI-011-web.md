@@ -31,6 +31,14 @@ Product Creation　 ·　 Cultural Creation
 
 ## A Question for OceanAI｜從一個問題開始
 
+### OceanAI Brand Prologue｜OceanAI 品牌序言
+
+With OceanAI, we take our name from the ocean and honor the human spirit of exploration.  
+Our name is also a declaration of what we believe: the ultimate purpose of intelligence is to help people lead the lives they value.
+
+OceanAI 以海洋為名，向人類探索未知的精神致敬。  
+這個名字也是我們的哲學宣言：智能的終極使命，是讓人能依照自己珍視的方式生活。
+
 **What can people see, understand, and experience firsthand through OceanAI?**
 
 **人們透過 OceanAI 這個 IP，能看見什麼、理解什麼、親身感受到什麼？**
