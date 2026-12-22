@@ -213,10 +213,6 @@ For OceanAI, I’d like to explore the possibility of a Super IP rooted in a wor
 
 **人工智能應當如何參與我們的日常生活？**
 
-“Its power does not lie only in its size, its depth, or its motion. The power of the ocean lies in what it makes possible.”
-
-「海的力量，不只在於它的廣闊、深度或流動。海的力量，在於它使什麼成為可能。」
-
 A writer, an engineer, a designer, and someone who lives with the product may each have a different answer.
 
 作者、工程師、設計師，以及每天使用產品的人，可能各有不同的答案。

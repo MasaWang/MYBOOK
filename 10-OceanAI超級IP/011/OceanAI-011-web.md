@@ -217,10 +217,6 @@ For OceanAI, I’d like to explore the possibility of a Super IP rooted in a wor
 
 **人工智能應當如何參與我們的日常生活？**
 
-“Its power does not lie only in its size, its depth, or its motion. The power of the ocean lies in what it makes possible.”
-
-「海的力量，不只在於它的廣闊、深度或流動。海的力量，在於它使什麼成為可能。」
-
 OceanAI designs for households as well as businesses, schools, and hospitals. We consider how intelligence can serve people in homes, commercial buildings, on school campuses, and in hospitals.
 
 OceanAI 面向家庭，也面向企業、學校和醫院；我們考慮的智慧空間，包括住宅、商業建築、校園和醫院。
