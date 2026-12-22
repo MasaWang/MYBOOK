@@ -213,13 +213,9 @@ For OceanAI, I’d like to explore the possibility of a Super IP rooted in a wor
 
 **人工智能應當如何參與我們的日常生活？**
 
-The opening of *Ocean of Intelligence* asks why the ocean matters: “Its power does not lie only in its size, its depth, or its motion. The power of the ocean lies in what it makes possible.”
+“Its power does not lie only in its size, its depth, or its motion. The power of the ocean lies in what it makes possible.”
 
-《智慧之海》在開篇談到為什麼選擇海洋：「海的力量，不只在於它的廣闊、深度或流動。海的力量，在於它使什麼成為可能。」
-
-Consider a classroom. If the internet connection drops, the teacher should still be able to dim the lights and carry on with the lesson.
-
-拿教室來說，即使外網中斷，老師也應該能照常調暗燈光，把這堂課講下去。
+「海的力量，不只在於它的廣闊、深度或流動。海的力量，在於它使什麼成為可能。」
 
 A writer, an engineer, a designer, and someone who lives with the product may each have a different answer.
 
